@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Local Lift Media — I sell the digital Supplier Link ($9.99) and Launch Kit ($19.99) for the tap-to-review card business. Instant access through Whop, sold internationally." />
+<link rel="icon" href="data:," />
+<title>Local Lift Media — Supplier Link &amp; Launch Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:#06060c;color:#f4f4fb;
+    font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(520px 360px at 92% 4%, rgba(124,58,237,.20), transparent 62%),
+      radial-gradient(460px 340px at 2% 46%, rgba(79,70,229,.14), transparent 62%),
+      radial-gradient(3px 3px at 12% 22%, rgba(196,181,253,.8), transparent 100%),
+      radial-gradient(2px 2px at 86% 34%, rgba(165,180,252,.7), transparent 100%),
+      radial-gradient(2.5px 2.5px at 6% 68%, rgba(139,92,246,.7), transparent 100%),
+      radial-gradient(2px 2px at 94% 76%, rgba(196,181,253,.6), transparent 100%);
+  }
+  a{color:inherit}
+  ::selection{background:#7c3aed;color:#fff}
+  .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px}
+  @media(min-width:760px){.wrap{padding:0 28px}}
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    position:relative;z-index:2;
+    border-bottom:1px solid rgba(165,180,252,.14);
+    background:rgba(6,6,12,.86);backdrop-filter:blur(10px);
+  }
+  .topbar-in{
+    max-width:1180px;margin:0 auto;padding:14px 16px;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+  }
+  @media(min-width:760px){.topbar-in{padding:16px 28px}}
+  .nav-links{display:none;gap:26px}
+  @media(min-width:760px){.nav-links{display:flex}}
+  .nav-links a{color:#b9bce0;text-decoration:none;font-size:14px;font-weight:600}
+  .nav-links a:hover{color:#fff}
+  .logo{font-weight:800;font-size:17px;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+  .logo .lift{color:#a78bfa}
+  .logo .ring-dot{
+    display:inline-block;width:20px;height:10px;margin-right:8px;vertical-align:middle;
+    border:2.5px solid #8b5cf6;border-radius:50%;transform:rotate(-14deg);
+    box-shadow:0 0 14px rgba(139,92,246,.75);
+  }
+  .top-actions{display:flex;gap:10px;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:48px;padding:12px 22px;border-radius:12px;border:1px solid transparent;
+    font:inherit;font-weight:800;font-size:15px;text-decoration:none;cursor:pointer;
+    transition:background .15s ease,border-color .15s ease,transform .15s ease;
+  }
+  .btn:active{transform:scale(.985)}
+  .btn-solid{background:linear-gradient(135deg,#7c3aed,#4f46e5);color:#fff}
+  .btn-solid:hover{background:linear-gradient(135deg,#8b5cf6,#6366f1)}
+  .btn-ghost{background:rgba(255,255,255,.04);color:#e6e8ff;border-color:rgba(165,180,252,.35)}
+  .btn-ghost:hover{border-color:#a5b4fc;color:#fff}
+  .btn-sm{min-height:42px;padding:9px 16px;font-size:14px;border-radius:10px}
+  @media(max-width:560px){.top-actions .btn-ghost{display:none}}
+
+  .crumb{margin:22px 0 16px;color:#9a9dc4;font-size:13.5px;font-weight:600}
+  .crumb a{text-decoration:none}
+  .crumb a:hover{color:#fff}
+
+  /* ---------- Product / checkout grid ---------- */
+  .grid{display:grid;gap:20px;align-items:start}
+  @media(min-width:980px){.grid{grid-template-columns:minmax(0,1.55fr) minmax(340px,1fr);gap:24px}}
+  .card{
+    background:linear-gradient(165deg,#12121f 0%,#0d0d18 100%);
+    border:1px solid rgba(165,180,252,.18);
+    border-radius:20px;padding:26px 22px;
+  }
+  @media(min-width:760px){.card{padding:34px 34px}}
+  .stack{display:grid;gap:20px}
+  @media(min-width:980px){.stack{gap:24px}}
+
+  .product-head{display:grid;gap:22px}
+  @media(min-width:640px){.product-head{grid-template-columns:190px 1fr;align-items:center}}
+  /* Cover tile, drawn in CSS/SVG */
+  .cover{
+    aspect-ratio:1;border-radius:16px;position:relative;overflow:hidden;
+    background:
+      radial-gradient(240px 180px at 85% -10%, rgba(167,139,250,.65), transparent 62%),
+      linear-gradient(145deg,#1e1b4b 0%,#4c1d95 58%,#6d28d9 100%);
+    border:1px solid rgba(196,181,253,.45);
+    padding:18px;display:flex;flex-direction:column;justify-content:space-between;
+  }
+  .cover .c-title{font-weight:800;font-size:19px;line-height:1.15;letter-spacing:.01em;text-transform:uppercase}
+  .cover .c-title span{display:block;color:#c4b5fd;font-size:13px;letter-spacing:.16em;margin-top:4px}
+  .cover-cards{display:flex;gap:10px;align-items:flex-end}
+  .mini-card{
+    flex:1;aspect-ratio:1.586;border-radius:9px;padding:9px 10px;
+    background:linear-gradient(140deg,#312e81,#7c3aed);
+    border:1px solid rgba(255,255,255,.4);
+    display:flex;flex-direction:column;justify-content:space-between;
+    font-size:10.5px;font-weight:800;line-height:1.2;
+  }
+  .mini-card:nth-child(1){transform:rotate(-6deg)}
+  .mini-card:nth-child(2){transform:rotate(5deg) translateY(-4px)}
+  .mini-card .stars{color:#fbbf24;font-size:11px;letter-spacing:1px}
+  .mini-card svg{width:20px;height:20px}
+  .mini-card svg path{fill:none;stroke:#fff;stroke-width:3.6;stroke-linecap:round}
+
+  .kicker{margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#a78bfa}
+  h1{margin:0;font-size:clamp(30px,5.4vw,46px);line-height:1.08;font-weight:800;letter-spacing:-.015em;text-transform:uppercase}
+  .intro{margin:16px 0 0;color:#c7c9e8;font-size:16px;line-height:1.65;max-width:58ch}
+  .intro strong{color:#fff}
+  .price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 14px;margin-top:20px}
+  .price-row .from{color:#9a9dc4;font-size:14px;font-weight:700}
+  .price-row .amount{font-size:34px;font-weight:800;letter-spacing:-.02em}
+  .price-row .amount.alt{color:#a78bfa}
+  .price-row .note{color:#9a9dc4;font-size:13.5px;font-weight:600}
+
+  .divider{border:0;border-top:1px solid rgba(165,180,252,.16);margin:28px 0}
+  h2{margin:0;font-size:clamp(21px,3.4vw,27px);font-weight:800;letter-spacing:-.01em;line-height:1.2}
+  .sub{margin:10px 0 0;color:#b9bce0;font-size:15px;line-height:1.6;max-width:62ch}
+
+  .checks{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px 26px}
+  @media(min-width:640px){.checks{grid-template-columns:1fr 1fr}}
+  .checks li{display:flex;gap:11px;align-items:flex-start;font-size:15px;line-height:1.5;color:#e6e8ff;font-weight:600}
+  .checks svg{flex:none;margin-top:2px}
+  .fine{margin:18px 0 0;color:#9a9dc4;font-size:13.5px;line-height:1.6}
+
+  /* Inside your download */
+  .inside-box{
+    margin-top:22px;border:1px solid rgba(165,180,252,.22);border-radius:16px;
+    background:rgba(6,6,14,.55);padding:20px;display:grid;gap:18px;
+  }
+  @media(min-width:640px){.inside-box{grid-template-columns:118px 1fr;align-items:center}}
+  .doc{
+    width:118px;aspect-ratio:.78;border-radius:10px;background:#eceaff;padding:14px 12px;
+    box-shadow:0 14px 30px rgba(0,0,0,.45);transform:rotate(-2deg);justify-self:center;
+  }
+  .doc .d-title{height:9px;width:72%;border-radius:99px;background:#6d28d9;margin-bottom:12px}
+  .doc .d-line{height:6px;border-radius:99px;background:#b9b3e8;margin-bottom:8px}
+  .doc .d-line.short{width:58%}
+  .doc .d-blur{height:26px;border-radius:6px;margin:12px 0;
+    background:linear-gradient(90deg,#c4b5fd,#818cf8);filter:blur(3px);opacity:.85}
+  .inside-tag{margin:0;font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#a78bfa}
+  .inside-box h3{margin:8px 0 6px;font-size:18px;font-weight:800;line-height:1.3}
+  .inside-box p{margin:0;color:#b9bce0;font-size:14.5px;line-height:1.6}
+  .inside-box a.jump{
+    display:inline-flex;align-items:center;gap:8px;margin-top:14px;min-height:40px;
+    color:#c4b5fd;font-weight:800;font-size:14.5px;text-decoration:none;
+  }
+  .inside-box a.jump:hover{color:#fff;text-decoration:underline}
+
+  .inside-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:0}
+  .inside-list li{
+    display:grid;grid-template-columns:38px 1fr auto;gap:14px;align-items:start;
+    padding:16px 0;border-top:1px solid rgba(165,180,252,.13);
+  }
+  .inside-list li:first-child{border-top:0;padding-top:4px}
+  .inside-list .n{
+    width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+    border:1.5px solid rgba(167,139,250,.65);color:#c4b5fd;font-weight:800;font-size:14px;
+  }
+  .inside-list h3{margin:2px 0 5px;font-size:16.5px;font-weight:800}
+  .inside-list p{margin:0;color:#b9bce0;font-size:14.5px;line-height:1.6}
+  .tier-tag{
+    font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    color:#c4b5fd;border:1px solid rgba(167,139,250,.5);border-radius:999px;
+    padding:5px 10px;white-space:nowrap;margin-top:3px;
+  }
+  @media(max-width:520px){
+    .inside-list li{grid-template-columns:38px 1fr}
+    .tier-tag{grid-column:2;justify-self:start}
+  }
+
+  /* What you get */
+  .get-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:16px}
+  .get-list li{display:flex;gap:14px;align-items:flex-start;font-size:15.5px;line-height:1.55;color:#e6e8ff;font-weight:600}
+  .get-list svg{flex:none;margin-top:1px;color:#a78bfa}
+
+  /* Calculator */
+  .calc{display:grid;gap:24px;margin-top:22px}
+  @media(min-width:700px){.calc{grid-template-columns:1fr 1fr;align-items:center}}
+  .calc label{font-size:16.5px;font-weight:800;display:block;margin-bottom:10px}
+  .calc label span{color:#c4b5fd}
+  .calc input[type="range"]{width:100%;accent-color:#8b5cf6;min-height:44px;cursor:pointer}
+  .calc-out{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .calc-out div{background:rgba(6,6,14,.55);border:1px solid rgba(165,180,252,.16);border-radius:14px;padding:16px}
+  .m-label{margin:0 0 5px;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#a5b4fc}
+  .m-value{margin:0;font-size:clamp(22px,3.6vw,29px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+
+  /* ---------- Checkout panel ---------- */
+  .checkout{
+    background:linear-gradient(170deg,#141428 0%,#0d0d1a 100%);
+    border:1px solid rgba(167,139,250,.4);border-radius:20px;padding:26px 22px;
+    box-shadow:0 24px 60px rgba(76,29,149,.35);
+  }
+  @media(min-width:980px){.checkout{position:sticky;top:22px}}
+  @media(min-width:760px){.checkout{padding:30px 28px}}
+  .co-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+  .co-head h2{font-size:22px}
+  .co-sub{display:flex;align-items:center;gap:8px;margin:8px 0 0;color:#b9bce0;font-size:13.5px;font-weight:600}
+  .co-sub svg{color:#a78bfa;flex:none}
+  .lock{
+    flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(124,58,237,.18);border:1px solid rgba(167,139,250,.55);color:#c4b5fd;
+  }
+  .total-row{
+    display:flex;align-items:baseline;justify-content:space-between;gap:14px;
+    margin-top:22px;padding-top:20px;border-top:1px solid rgba(165,180,252,.16);
+  }
+  .total-row .t-label{color:#b9bce0;font-size:14px;font-weight:600}
+  .total-row .t-amount{font-size:30px;font-weight:800;letter-spacing:-.02em}
+  .total-note{margin:6px 0 0;text-align:right;color:#a78bfa;font-size:13px;font-weight:700}
+
+  .tier-picker{margin:22px 0 0;padding:0;border:0;display:grid;gap:12px}
+  .tier-picker legend{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#a5b4fc;margin-bottom:12px;padding:0}
+  .tier{
+    display:block;cursor:pointer;border-radius:14px;padding:16px 18px;
+    background:rgba(6,6,14,.55);border:1.5px solid rgba(165,180,252,.22);
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .tier:hover{border-color:rgba(167,139,250,.65)}
+  .tier input{position:absolute;opacity:0;pointer-events:none}
+  .tier:has(input:checked){border-color:#8b5cf6;background:rgba(124,58,237,.14)}
+  .tier:has(input:focus-visible){outline:2px solid #c4b5fd;outline-offset:2px}
+  .tier-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .tier-name{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px}
+  .radio-dot{
+    width:19px;height:19px;border-radius:50%;flex:none;
+    border:2px solid rgba(165,180,252,.6);display:grid;place-items:center;
+  }
+  .tier:has(input:checked) .radio-dot{border-color:#a78bfa}
+  .tier:has(input:checked) .radio-dot::after{content:"";width:9px;height:9px;border-radius:50%;background:#a78bfa}
+  .tier-price{font-weight:800;font-size:18px}
+  .tier-desc{margin:9px 0 0;color:#b9bce0;font-size:13.5px;line-height:1.55}
+  .tier-flag{
+    display:inline-block;margin-left:8px;vertical-align:middle;
+    font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;
+    background:#7c3aed;color:#fff;border-radius:999px;padding:4px 9px;
+  }
+
+  .co-includes{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+  .co-includes li{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.5;color:#dfe2ff;font-weight:600}
+  .co-includes svg{flex:none;margin-top:2px}
+
+  .buy-btn{width:100%;min-height:58px;margin-top:24px;font-size:16.5px;border-radius:14px}
+  .co-note{margin:14px 0 0;text-align:center;color:#9a9dc4;font-size:13px;line-height:1.6}
+  .trust{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:10px;
+    margin-top:22px;padding-top:20px;border-top:1px solid rgba(165,180,252,.16);
+    text-align:center;
+  }
+  .trust div{color:#b9bce0;font-size:12px;font-weight:700;line-height:1.4}
+  .trust svg{display:block;margin:0 auto 7px;color:#a78bfa}
+
+  /* ---------- FAQ ---------- */
+  section{scroll-margin-top:20px}
+  .faq-list{margin-top:22px;display:grid;gap:12px}
+  details{
+    background:rgba(6,6,14,.5);border:1px solid rgba(165,180,252,.16);
+    border-radius:14px;padding:0 20px;
+  }
+  summary{
+    cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;
+    min-height:58px;padding:15px 0;font-weight:800;font-size:16px;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary .plus{
+    flex:none;width:30px;height:30px;border-radius:50%;
+    border:1px solid rgba(167,139,250,.6);color:#c4b5fd;
+    display:grid;place-items:center;font-size:19px;font-weight:600;line-height:1;
+    transition:transform .2s ease;
+  }
+  details[open] summary .plus{transform:rotate(45deg)}
+  details p{margin:0 0 18px;color:#c7c9e8;line-height:1.65;font-size:15px;max-width:66ch}
+  details p b{color:#fff}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn,summary .plus,.tier{transition:none}
+  }
+
+  /* ---------- Three steps strip ---------- */
+  .steps-strip{margin-top:24px}
+  .steps{display:grid;gap:22px;margin-top:24px}
+  @media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr);gap:28px}}
+  .step .num{
+    width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+    background:linear-gradient(135deg,#7c3aed,#4f46e5);color:#fff;
+    font-weight:800;font-size:15px;
+  }
+  .step h3{margin:14px 0 7px;font-size:17px;font-weight:800}
+  .step p{margin:0;color:#b9bce0;font-size:14.5px;line-height:1.6}
+
+  footer{
+    margin-top:8px;padding:28px 4px 40px;color:#9a9dc4;font-size:14px;font-weight:600;
+  }
+  .f-top{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;justify-content:space-between}
+  .fbrand{color:#fff;font-weight:800;font-size:15px}
+  .f-links{display:flex;flex-wrap:wrap;gap:6px 22px}
+  footer a{color:#c7c9e8;text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+  footer a:hover{color:#fff;text-decoration:underline}
+  .f-legal{margin-top:20px;padding-top:18px;border-top:1px solid rgba(165,180,252,.16)}
+  .f-legal p{margin:0;line-height:1.6;max-width:72ch}
+  .f-legal .copyright{color:#e6e8ff;font-weight:800;margin-bottom:6px}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#product">Products</a>
+      <a href="#inside">What's inside</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="logo" href="#product" aria-label="Local Lift Media"><span class="ring-dot" aria-hidden="true"></span>LOCAL <span class="lift">LIFT</span> MEDIA</a>
+    <div class="top-actions">
+      <a class="btn btn-ghost btn-sm" href="https://instagram.com/localliftmedia1" target="_blank" rel="noopener">@localliftmedia1</a>
+      <a class="btn btn-solid btn-sm" href="#checkout">Get access</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="crumb"><a href="#product">&larr; All products</a> &nbsp;/&nbsp; Digital downloads</p>
+
+  <div class="grid">
+    <!-- Left column -->
+    <div class="stack">
+      <section class="card" id="product" aria-labelledby="product-h">
+        <div class="product-head">
+          <div class="cover" aria-hidden="true">
+            <div class="c-title">Google Review<span>NFC card supplier</span></div>
+            <div class="cover-cards">
+              <div class="mini-card">
+                <span>Tap to review</span>
+                <span class="stars">★★★★★</span>
+              </div>
+              <div class="mini-card">
+                <span>Review us</span>
+                <svg viewBox="0 0 48 48"><path d="M14 18a10 10 0 0 1 0 12"/><path d="M21 13a17 17 0 0 1 0 22"/><path d="M28 8a24 24 0 0 1 0 32"/></svg>
+              </div>
+            </div>
+          </div>
+          <div>
+            <p class="kicker">Digital product · Instant access</p>
+            <h1 id="product-h">NFC Review Card Supplier Link &amp; Launch Kit</h1>
+            <p class="intro">I'm going to be straight with you: I don't sell you a box of cards. <strong>I sell you the source and the system.</strong> Businesses pay $25 for a tap-to-review card built from a blank that costs about 20 to 30 cents — a customer taps their phone, the Google review page opens, and the business gets asked at exactly the right moment. I packaged where I buy those blanks and exactly how I run it, and I sell it to you as a download.</p>
+            <div class="price-row">
+              <span class="from">From</span>
+              <span class="amount">$9.99</span>
+              <span class="amount alt">$19.99</span>
+              <span class="note">Supplier Link / Launch Kit · one payment, no subscription</span>
+            </div>
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <h2>Why buy this from me?</h2>
+        <ul class="checks">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>I give you three verified supplier listings, not one mystery link</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>I tell you which listings actually ship fast</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>I show you the exact starter quantity to order</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>I include what to message the supplier, word for word</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>I share the tips and tricks I learned the hard way</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>I sell it internationally — you run it wherever you live</li>
+        </ul>
+        <p class="fine">This is digital information, not physical inventory. I never ship you anything — you order your own blank cards from the supplier, and they arrive in about two weeks.</p>
+
+        <div class="inside-box">
+          <div class="doc" aria-hidden="true">
+            <div class="d-title"></div>
+            <div class="d-line"></div>
+            <div class="d-line"></div>
+            <div class="d-blur"></div>
+            <div class="d-line"></div>
+            <div class="d-line short"></div>
+          </div>
+          <div>
+            <p class="inside-tag">Inside your download</p>
+            <h3>My supplier contact &amp; ordering instructions</h3>
+            <p>I list every section for free below so you know exactly what you're paying for. The supplier listings and scripts themselves stay hidden until you check out — that's the whole product.</p>
+            <a class="jump" href="#inside">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7S2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+              See what's inside
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="inside" aria-labelledby="inside-h">
+        <h2 id="inside-h">What you get</h2>
+        <p class="sub">Here's the full contents list, free, before you pay me anything. Each piece shows which tier I unlock it in.</p>
+        <ul class="inside-list">
+          <li><span class="n">1</span><div>
+            <h3>The supplier listings</h3>
+            <p>I give you three verified listings for blank NFC cards at about $0.20 to $0.30 per card — actually-cheap cards, which ones ship fast, the exact starter quantity, what to message the supplier, and the tips and tricks I learned along the way.</p>
+          </div><span class="tier-tag">Both tiers</span></li>
+          <li><span class="n">2</span><div>
+            <h3>The model in one page</h3>
+            <p>I break down what the card does, why businesses pay for it, and the margin math behind the whole business.</p>
+          </div><span class="tier-tag">Launch Kit</span></li>
+          <li><span class="n">3</span><div>
+            <h3>My programming tutorial</h3>
+            <p>I walk you through it step by step with just your phone: getting the review link, writing it to the card, and testing it before you deliver.</p>
+          </div><span class="tier-tag">Launch Kit</span></li>
+          <li><span class="n">4</span><div>
+            <h3>How I price it</h3>
+            <p>I show you my $25 single and $100 five-pack structure, the margins, and when I discount — which is almost never.</p>
+          </div><span class="tier-tag">Launch Kit</span></li>
+          <li><span class="n">5</span><div>
+            <h3>My walk-in pitch</h3>
+            <p>I give you the script I actually use, how I demo the tap live, how I close for the demo instead of the sale, and how I answer the objections every owner raises.</p>
+          </div><span class="tier-tag">Launch Kit</span></li>
+          <li><span class="n">6</span><div>
+            <h3>Finding businesses</h3>
+            <p>I show you how I build a target list of businesses that need reviews, and which kinds of businesses say yes first.</p>
+          </div><span class="tier-tag">Launch Kit</span></li>
+        </ul>
+
+        <hr class="divider" />
+
+        <ul class="get-list">
+          <li>
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 19.5h16"/></svg>
+            <span>Your digital product and my included instructions, ready the second you pay</span>
+          </li>
+          <li>
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 5.8v5.4c0 4.6 3 7.7 7 9.3 4-1.6 7-4.7 7-9.3V5.8Z"/><path d="m9 11.8 2.2 2.2L15.5 9.7"/></svg>
+            <span>Your private access unlocks as soon as Whop confirms your payment</span>
+          </li>
+          <li>
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
+            <span>Your receipt and access link land in your email too, so you can't lose them</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" id="math" aria-labelledby="math-h">
+        <h2 id="math-h">Run my numbers yourself</h2>
+        <p class="sub">I charge businesses $25 for a card that costs me about 30 cents blank. Move the slider and see what that looks like at your pace.</p>
+        <div class="calc">
+          <div>
+            <label for="cardsSold">Cards you sell: <span id="cardsSoldLabel">20</span></label>
+            <input type="range" id="cardsSold" min="1" max="200" step="1" value="20" />
+            <p class="fine">Card cost only. Your time, travel, and any shop fees are yours to factor in, and I'm not guaranteeing you income — how many you sell depends on how many doors you walk through.</p>
+          </div>
+          <div class="calc-out">
+            <div><p class="m-label">Card revenue</p><p class="m-value" id="revenueOut">$500</p></div>
+            <div><p class="m-label">Blank card cost</p><p class="m-value" id="costOut">$6</p></div>
+            <div><p class="m-label">Difference</p><p class="m-value" id="diffOut">$494</p></div>
+            <div><p class="m-label">Supplier Link covered</p><p class="m-value" id="coverOut">1 card</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="faq" aria-labelledby="faq-h">
+        <h2 id="faq-h">Questions I get asked</h2>
+        <p class="sub">I'd rather answer these honestly now than have you guess after paying.</p>
+        <div class="faq-list">
+          <details>
+            <summary>What do I get for $9.99?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>You get my three verified supplier listings for blank NFC cards at about $0.20 to $0.30 per card — actually-cheap cards, not the marked-up ones. I tell you which listings to order from that ship fast, the exact starter quantity to begin with, what to message the supplier, and the tips and tricks I learned along the way.</p>
+          </details>
+          <details>
+            <summary>Why not just find the supplier for free?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>You can try — I did. What you're paying me for is skipping the hours of trial and error sorting through listings: the ones that look cheap until shipping, the ones that ship slowly, the ones that aren't what they claim. My Supplier Link is the short list that already survived that sorting.</p>
+          </details>
+          <details>
+            <summary>How fast do I get access, and do you ship me cards?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>Access is instant: you pay on Whop and your tier unlocks right away. I sell this internationally. And no, I don't ship you cards — I'm not selling anything physical anymore. You order your own blanks from my supplier listings, and they arrive in about two weeks.</p>
+          </details>
+          <details>
+            <summary>What's the difference between the two tiers?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>My Supplier Link at <b>$9.99</b> is the source: three verified listings, which ones ship fast, the exact starter quantity, and my tips and tricks. My Launch Kit at <b>$19.99</b> adds the full system — my core guide, programming tutorial, walk-in pitch script, pricing structure, and how I build a business target list. If you're starting from zero, I'd take the Launch Kit.</p>
+          </details>
+          <details>
+            <summary>I'm not a salesperson. How do I get a business to buy one?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>Honestly? It takes in-person sales. There's no way around walking in and talking to owners — that's how I do it. What my Launch Kit does is walk you through everything I did to start selling these to actual businesses, step by step: what I say, how I demo the tap live, and how I close, so you're following a path that already worked instead of improvising at the counter.</p>
+          </details>
+          <details>
+            <summary>What if it doesn't work for me? Can I get a refund?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>My Supplier Link ($9.99) has no refunds: you get instant access to my supplier listings the moment you pay, and once you've seen them, you have the thing you paid for. My Launch Kit ($19.99) has a 7-day refund window, as long as you've completed less than 15% of the lessons. Go through the kit and it's yours; barely open it and change your mind within seven days, and you can get your money back.</p>
+          </details>
+          <details>
+            <summary>Can I buy this internationally?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>Yes — I sell it internationally, and the business works wherever businesses take reviews. You order your blank cards yourself from the supplier, they arrive in about two weeks, and shipping times and costs vary by destination.</p>
+          </details>
+          <details>
+            <summary>Do businesses need an app or a subscription?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>No. The card opens the review page when a phone taps it. There's no app to install and no monthly fee for the business, which is a big part of why owners say yes when I pitch it.</p>
+          </details>
+          <details>
+            <summary>Is income guaranteed?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>No, and I'd be careful with anyone who promises you that. My margin math is real: businesses pay $25 for a programmed card built from a blank that costs about 20 to 30 cents. How many you sell depends on how many doors you walk through.</p>
+          </details>
+          <details>
+            <summary>Are there review rules I need to follow?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>Yes. Never pay for reviews and never gate them — you ask every customer the same way and let them write whatever they honestly think. I cover the rules in the kit so your cards help businesses without putting their listings at risk.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <!-- Right column: checkout -->
+    <aside class="checkout" id="checkout" aria-labelledby="checkout-h">
+      <div class="co-head">
+        <div>
+          <h2 id="checkout-h">Secure checkout</h2>
+          <p class="co-sub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 19.5h16"/></svg>
+            Instant digital delivery through Whop
+          </p>
+        </div>
+        <span class="lock" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+        </span>
+      </div>
+
+      <div class="total-row">
+        <span class="t-label">Total (USD)</span>
+        <span class="t-amount" id="totalAmount">$19.99</span>
+      </div>
+      <p class="total-note" id="totalNote">One payment · no subscription · sold internationally</p>
+
+      <fieldset class="tier-picker">
+        <legend>Pick your tier</legend>
+        <label class="tier">
+          <input type="radio" name="tier" value="supplier" />
+          <span class="tier-top">
+            <span class="tier-name"><span class="radio-dot" aria-hidden="true"></span>Supplier Link</span>
+            <span class="tier-price">$9.99</span>
+          </span>
+          <span class="tier-desc" style="display:block">Just my source. The cheapest way in, and the piece everything else depends on.</span>
+        </label>
+        <label class="tier">
+          <input type="radio" name="tier" value="kit" checked />
+          <span class="tier-top">
+            <span class="tier-name"><span class="radio-dot" aria-hidden="true"></span>Launch Kit<span class="tier-flag">Most complete</span></span>
+            <span class="tier-price">$19.99</span>
+          </span>
+          <span class="tier-desc" style="display:block">My supplier link plus the full system for programming, pitching, and pricing.</span>
+        </label>
+      </fieldset>
+
+      <ul class="co-includes" id="coIncludes" aria-live="polite"></ul>
+
+      <a class="btn btn-solid buy-btn" id="buyBtn" href="https://whop.com/localliftmedia-org/local-lift-media-launch-kit" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+        <span id="buyBtnText">Get the Launch Kit — $19.99</span>
+      </a>
+      <p class="co-note">I send you to Whop to pay — they handle the card payment and unlock your access the second it goes through. Your receipt and access link go to your email.</p>
+
+      <div class="trust">
+        <div>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>
+          Instant access
+        </div>
+        <div>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 5.8v5.4c0 4.6 3 7.7 7 9.3 4-1.6 7-4.7 7-9.3V5.8Z"/></svg>
+          Secure payment
+        </div>
+        <div>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
+          Email receipt
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Three steps -->
+  <section class="card steps-strip" aria-labelledby="steps-h">
+    <h2 id="steps-h">From payment to download in three steps</h2>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <h3>Pay securely on Whop</h3>
+        <p>You pick your tier above and I send you to Whop to check out. They handle the payment, I handle the product.</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h3>Get instant access</h3>
+        <p>The second your payment goes through, your tier unlocks — my supplier listings, or the listings plus my full guide and scripts.</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h3>Check your email</h3>
+        <p>Your receipt and access link arrive in your inbox too. Then you order your blanks, and in about two weeks you're ready to walk in and demo.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="f-top">
+      <span class="fbrand">Local Lift Media</span>
+      <span>Supplier Link $9.99 · Launch Kit $19.99 · Sold internationally</span>
+      <nav class="f-links" aria-label="Contact">
+        <a href="https://instagram.com/localliftmedia1" target="_blank" rel="noopener">@localliftmedia1</a>
+        <a href="#faq">FAQ</a>
+        <a href="#checkout">Get access</a>
+      </nav>
+    </div>
+    <div class="f-legal">
+      <p class="copyright">© 2026 Local Lift Media. All rights reserved.</p>
+      <p>I sell digital products only — my Supplier Link and Launch Kit for the tap-to-review card business. Nothing physical ships from me; you order your own blank cards from the supplier.</p>
+    </div>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var TIERS = {
+    supplier: {
+      amount: '$9.99',
+      note: 'One payment · no subscription · sold internationally',
+      href: 'https://whop.com/localliftmedia-org/local-lift-media-nfc-review-card-supplier-link',
+      button: 'Get the Supplier Link — $9.99',
+      includes: [
+        'My three verified supplier listings',
+        'Cards at about $0.20 to $0.30 each',
+        'Which listings ship fast',
+        'The exact starting quantity',
+        'What to message the supplier',
+        'My tips and tricks learned along the way'
+      ]
+    },
+    kit: {
+      amount: '$19.99',
+      note: 'One payment · no subscription · sold internationally',
+      href: 'https://whop.com/localliftmedia-org/local-lift-media-launch-kit',
+      button: 'Get the Launch Kit — $19.99',
+      includes: [
+        'Everything in my Supplier Link',
+        'My core guide — the model in one page',
+        'My programming tutorial',
+        'My walk-in pitch script',
+        'My pricing structure',
+        'How I build a business target list'
+      ]
+    }
+  };
+  var total = document.getElementById('totalAmount');
+  var note = document.getElementById('totalNote');
+  var buyBtn = document.getElementById('buyBtn');
+  var buyText = document.getElementById('buyBtnText');
+  var includes = document.getElementById('coIncludes');
+  var check = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>';
+
+  function render(key){
+    var t = TIERS[key];
+    if (!t) return;
+    total.textContent = t.amount;
+    note.textContent = t.note;
+    buyBtn.href = t.href;
+    buyText.textContent = t.button;
+    includes.innerHTML = t.includes.map(function(item){
+      return '<li>' + check + '<span>' + item + '</span></li>';
+    }).join('');
+  }
+  var radios = document.querySelectorAll('input[name="tier"]');
+  radios.forEach(function(r){
+    r.addEventListener('change', function(){ if (r.checked) render(r.value); });
+  });
+  render('kit');
+
+  var slider = document.getElementById('cardsSold');
+  if (slider) {
+    var label = document.getElementById('cardsSoldLabel');
+    var revenue = document.getElementById('revenueOut');
+    var cost = document.getElementById('costOut');
+    var diff = document.getElementById('diffOut');
+    var cover = document.getElementById('coverOut');
+    function money(n){
+      return '$' + n.toLocaleString('en-US', {minimumFractionDigits: n % 1 === 0 ? 0 : 2, maximumFractionDigits: 2});
+    }
+    function update(){
+      var cards = parseInt(slider.value, 10);
+      var rev = cards * 25;
+      var cst = cards * 0.30;
+      label.textContent = cards;
+      revenue.textContent = money(rev);
+      cost.textContent = money(cst);
+      diff.textContent = money(rev - cst);
+      cover.textContent = rev >= 9.99 ? '1 card' : 'Not yet';
+    }
+    slider.addEventListener('input', update);
+    update();
+  }
+})();
+</script>
+</body>
+</html>
